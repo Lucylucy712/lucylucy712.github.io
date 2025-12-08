@@ -11,7 +11,6 @@ You can also find my articles on my [Google Scholar](https://scholar.google.com/
 - SHAP Stability in Credit Risk Management: A Case Study in Credit Card Default Model
 *Risks*, Dec 2025. [[Article](https://www.mdpi.com/2227-9091/13/12/238)]
 
-
 - MetaPrism: A versatile toolkit for joint taxa/gene analysis of metagenomic sequencing data
 *G3*, Apr 2021. [[Article](https://academic.oup.com/g3journal/article/11/4/jkab046/6169530)]
 
