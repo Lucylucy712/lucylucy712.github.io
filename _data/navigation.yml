@@ -14,9 +14,6 @@ main:
   - title: "Featured Projects"
     url: /featured-projects/
 
-  - title: "Work Notes"
-    url: /work-notes/
-
   #- title: "Talks"
   #  url: /talks/    
 
