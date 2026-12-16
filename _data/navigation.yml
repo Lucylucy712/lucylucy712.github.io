@@ -11,6 +11,9 @@ main:
   - title: "Publications"
     url: /publications/
 
+  - title: "Featured Projects"
+    url: /featured-projects/
+
   #- title: "Talks"
   #  url: /talks/    
 
