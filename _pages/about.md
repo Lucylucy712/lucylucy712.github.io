@@ -18,6 +18,8 @@ My expertise spans model validation, machine learning, statistical modeling, and
 **I am seeking opportunities in Quantitative Risk or Model Development, particularly in Fixed Income, Credit Risk, or Market Risk domains.**
 
 
+**Featured research** · [Why did KS fall?](/ks/) Explore four diagnostic steps and ten simulated cases in credit risk model validation.
+
 Working Experience
 ======
 - Model Risk Management Validator 
